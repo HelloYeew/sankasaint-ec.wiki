@@ -1,3 +1,5 @@
+# Plan for migrating old flow to new flow
+
 ## Overview
 
 The new flow is a complete rewrite from the old flow but we don't want the old system to completely break 
@@ -7,7 +9,13 @@ so that's why we need to gradually migrate the old flow to the new flow without 
 
 Note : The migration plan is not final and may change in the future.
 
-### 🟢 Migrate and rename all old tables that need to change to legacy tables
+Sign :
+- 🔴 : Not started
+- ✈ : In progress
+- 🚀 : Code worked, waiting for deployment
+- 🟢 : Done
+
+### 🚀 Migrate and rename all old tables that need to change to legacy tables
 
 Since we need to store all legacy data we need to migrate all old tables that need to change to legacy tables and on the new flow 
 we will create a new table that will store the new data.
