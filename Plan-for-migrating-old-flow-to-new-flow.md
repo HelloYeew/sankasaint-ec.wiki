@@ -15,16 +15,18 @@ Sign :
 - 🚀 : Code worked, waiting for deployment
 - 🟢 : Done
 
-### 🚀 Migrate and rename all old tables that need to change to legacy tables
+### 🟢 Migrate and rename all old tables that need to change to legacy tables
 
 Since we need to store all legacy data we need to migrate all old tables that need to change to legacy tables and on the new flow 
 we will create a new table that will store the new data.
 
 On a new run, the old database table will rename to `Legacy<name>` without effect the current frontend and API.
 
-### ✈ Make frontend show the legacy data with legacy sign
+### 🟢 Make frontend show the legacy data with legacy sign
 
 We will start make some 'sign' on the frontend that this data comes from the old database.
+
+Now frontend will show all data that's come from the old database with a yellow legacy sign to show that this is a data from old database.
 
 ### ✈ Create a new table for the new data
 
