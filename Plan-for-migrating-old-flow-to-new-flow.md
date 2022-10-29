@@ -1,5 +1,3 @@
-# Plan for migrating old flow to new flow
-
 ## Overview
 
 The new flow is a complete rewrite from the old flow but we don't want the old system to completely break 
