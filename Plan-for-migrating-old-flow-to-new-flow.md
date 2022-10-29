@@ -28,11 +28,17 @@ We will start make some 'sign' on the frontend that this data comes from the old
 
 Now frontend will show all data that's come from the old database with a yellow legacy sign to show that this is a data from old database.
 
-### ✈ Create a new table for the new data
+### 🟢 Create a new table for the new data
 
 After finish seperate the old data and the new data we will create a new table for the new data with the new schema.
 
-### 🔴 Make frontend show both old and new data
+The new schema has ready but it won't show in frontend yet
+
+### ✈ Add function to migrate data from old table to new table
+
+Since we want the migration to be smooth as possible that's why we try to create a script that can 'copy' the old database to new database with new format.
+
+### ✈ Make frontend show both old and new data
 
 After finish creating the new table we will make the frontend show both old and new data. Except the form that still target to the old table.
 
