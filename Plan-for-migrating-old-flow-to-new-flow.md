@@ -32,17 +32,23 @@ After finish seperate the old data and the new data we will create a new table f
 
 The new schema has ready but it won't show in frontend yet
 
-### ✈ Add function to migrate data from old table to new table
+### 🟢 Add function to migrate data from old table to new table
 
 Since we want the migration to be smooth as possible that's why we try to create a script that can 'copy' the old database to new database with new format.
 
-### ✈ Make frontend show both old and new data
+We have a utility menu that can completely migrate all of the old data in legacy table to a new one in one click.
+
+### 🟢 Make frontend show both old and new data
 
 After finish creating the new table we will make the frontend show both old and new data. Except the form that still target to the old table.
 
-### 🔴 Apply change on the form to target to the new table
+Now almost all frontend now show both data from legacy and new table but the legacy data will not be bale to edit anymore.
+
+### 🟢 Apply change on the form to target to the new table
 
 After finish showing both old and new data we will apply change on the form to target to the new table.
+
+All models in new schema have received a form update to target `ModelForm` to a new model instead of the old schema.
 
 ### 🔴 Add / Drop the old view that show the old data
 
