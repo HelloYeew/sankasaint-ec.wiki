@@ -1,7 +1,7 @@
 # Welcome to the wiki!
 Here you will find some useful information about this project, which will hopefully answer any pressing questions you might have.
 
-## What is `sankasaint-ec` ?
+## What is `sankasaint-ec`?
 `sankasaint-ec` is a repository for a cross-group project, where we build applications centered around the 3 modules of the election system in Thailand. 
 <br>The 3 modules are Election Committee, Government, and Voter. Our group is called **Sankasaint** and we are responsible for the **Election Committee** module, hence the name `sankasaint-ec`.
 
