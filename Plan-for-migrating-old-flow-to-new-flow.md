@@ -50,6 +50,8 @@ After finish showing both old and new data we will apply change on the form to t
 
 All models in new schema have received a form update to target `ModelForm` to a new model instead of the old schema.
 
-### 🔴 Add / Drop the old view that show the old data
+### 🟢 Add / Drop the old view that show the old data
 
 After finish almost all the migration process, we will start remove some view that's show the old data.
+
+All legacy data now show using the `/legacy` path.
