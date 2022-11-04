@@ -12,7 +12,7 @@ Our documentations are stored within Google Drive and GitHub wiki. They include 
 - Gantt chart
 - User stories
 - Configuration Management documentation
-- Group overview
+- Project overview
 
 The links to documents stored externally will be provided in the [Link Hub](https://github.com/HelloYeew/sankasaint-ec/wiki/Link-Hub) page.
 
