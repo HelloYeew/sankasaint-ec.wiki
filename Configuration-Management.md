@@ -24,6 +24,16 @@ We apply the below procedures to handle change requests:
 4. **Implementation** - Update the project according to the proposed change. This includes things such as documentation and source code.
 
 ## Access Control
-TBA
+The table illustrates the access levels of each team.
+| Item | Product Owner | Scrum Master | Developers |
+|------|---------------|--------------|------------|
+| Presentation slides | 🟢 | 🟢 | 🟢 |
+| Gantt chart | 🔴 | 🟢 | 🔴 |
+| Configuration Management documentation | 🔴 | 🟢 | 🟢 |
+| User story |  🟢 | 🟢 | 🔴 |
+| GitHub wiki | 🟢 | 🟢 | 🟢 |
+
+> 🟢 - Access permitted.<br>
+> 🔴 - Access denied.
 
 
