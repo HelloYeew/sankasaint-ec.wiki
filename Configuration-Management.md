@@ -27,6 +27,7 @@ We apply the below procedures to handle change requests:
 The table illustrates the access levels of each team.
 | Item | Product Owner | Scrum Master | Developers |
 |------|---------------|--------------|------------|
+| Source code | 🟢 | 🟢 | 🟢 |
 | Presentation slides | 🟢 | 🟢 | 🟢 |
 | Gantt chart | 🔴 | 🟢 | 🔴 |
 | Configuration Management documentation | 🔴 | 🟢 | 🟢 |
