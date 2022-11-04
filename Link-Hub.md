@@ -1,5 +1,5 @@
 # Welcome to Link Hub!
-Click on any document link to view its content!
+Click on any document link to view its content.
 
 ## Documentation
 | Name | Description |
