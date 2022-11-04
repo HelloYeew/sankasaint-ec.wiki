@@ -26,5 +26,5 @@ We are currently working with 2 groups from 2 different modules:
 
 Clicking on any of the groups' name will take you to their GitHub repository.
 
-## What if I want to know more in-depth details about your group?
+## What if I want to know even more about your group?
 If that's the case, then be sure to check out the other pages in this wiki!
