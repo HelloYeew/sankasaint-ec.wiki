@@ -12,4 +12,4 @@ Click on any document link to view its content!
 | Name | Description |
 |------|-------------|
 | [First Presentation Slides](https://docs.google.com/presentation/d/1SKPvV0uwtA_OePDjS1g96H7LbQz8hm09uZ5io3SRwPs/edit?usp=sharing) | Our first ever presentation slides. |
-| [Second Presentation Slides](https://docs.google.com/presentation/d/10lb3sbKPpWr0PmMtjaSfEkiOxER_XVOKGQ9Pf_KIoYc/edit?usp=share_link) | Our second presentation slides. It focuses on progress report. |
+| [Second Presentation Slides](https://docs.google.com/presentation/d/10lb3sbKPpWr0PmMtjaSfEkiOxER_XVOKGQ9Pf_KIoYc/edit?usp=share_link) | Our second presentation slides, focusing on progress report. |
